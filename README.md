@@ -1,7 +1,7 @@
 <pre>
 lyden@chai
 -------------------------------------------------------------------------
-Role         : Senior Frontend Developer
+Role         : Frontend Developer
 Education    : B.S. in Computer Science (AEU) · Assoc. Web Program (PNC)
 Location     : Phnom Penh, Cambodia
 Portfolio    : https://lyden-chai.netlify.app/
@@ -62,7 +62,7 @@ Stats.Design ................. Pixel-Perfect Responsive UI · Design Systems
 <!-- ### Work Experience
 
 **Frontend Developer** — Polygram Solution Co., Ltd.  
-*May 2024 – Present*
+*May 2024 – Aug 2026*
 * Developing and maintaining enterprise web applications with Angular (v15–v20), converting complex Figma designs into responsive interfaces.
 * Integrating REST APIs, state management workflows, and building reusable UI component libraries for scalability.
 * Optimizing client-side rendering and asset performance across large-scale portals.
