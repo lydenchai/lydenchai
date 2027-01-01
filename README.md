@@ -1,12 +1,12 @@
 <pre>
 lyden@chai
--------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------
 Role         : Frontend Developer
 Education    : B.S. in Computer Science (AEU) · Assoc. Web Program (PNC)
 Location     : Phnom Penh, Cambodia
 Portfolio    : https://lyden-chai.netlify.app/
 IDE & Tools  : VS Code · Antigravity
--------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------
 Languages.Programming ........ TypeScript · JavaScript (ES6+)
 Languages.Frontend ........... HTML5 · CSS3 · SCSS / SASS · Tailwind CSS · Bootstrap
 Languages.Framework .......... Angular (v15–v20) · Vue.js (v2 & v3) · React.js
@@ -14,14 +14,14 @@ Languages.State & Async ...... RxJS · NgRx · Vuex · Context API
 Languages.Backend ............ Node.js · Express.js · PHP (Laravel)
 Languages.Database ........... MySQL · MongoDB · Sequelize
 DevOps & Infrastructure ...... Docker · Nginx · REST APIs · Git Workflow
--------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------
 Hobbies.Software ............. Web Architecture · UI/UX Component Systems
 Hobbies.Hardware ............. PC Building · Custom Keyboards
--------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------
 Contact.Email ................ ****************
 Contact.LinkedIn ............. ****************
 Contact.GitHub ............... https://github.com/lydenchai
--------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------
 Stats.Domain ................. GovTech Portals · Enterprise Systems · E-Commerce
 Stats.Focus .................. Frontend Architecture · Performance Optimization
 Stats.Design ................. Pixel-Perfect Responsive UI · Design Systems
